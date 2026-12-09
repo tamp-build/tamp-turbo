@@ -47,7 +47,7 @@ jobs:
 
       - name: Install Turborepo
         run: |
-          npm install -g turbo@2.9.12
+          npm install -g --ignore-scripts turbo@2.9.12
           turbo --version
 
       - name: Install supported .NET SDKs
